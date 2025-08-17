@@ -1,0 +1,21 @@
+[
+  {
+    "sha": "HEAD",
+    "author": "Caleb",
+    "commit": {
+      "date": "2025-08-17T13:33:35.000Z",
+      "message": "Commit inicial: proyecto base con funcionalidad de suma funcionando",
+      "url": "https://github.com/CalebBav234/TDDLabSumadorMultiplicador/commit/HEAD"
+    },
+    "stats": {
+      "total": 55930,
+      "additions": 38554,
+      "deletions": 17376,
+      "date": "2025-08-17"
+    },
+    "coverage": 100,
+    "test_count": 1,
+    "failed_tests": 0,
+    "conclusion": "success"
+  }
+]
